@@ -7,6 +7,9 @@
 - System Architect
 - System Design
 
+### 🧑‍🏫 **Teaching** 
+- Professor
+
 ### 📋 **Projecs**  
 1. **Automated Code Review and Bug Detection**
 
