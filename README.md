@@ -1,6 +1,7 @@
 ### 🔧 **Tech & Engineering**  
 - Machine Learning Engineer
 - AI Engineer
+- Cybersecurity
 
 ### ⚙️ **System and Design**  
 - System Architect
